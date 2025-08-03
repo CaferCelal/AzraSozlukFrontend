@@ -1,0 +1,123 @@
+/* sign up css */
+.signup-background {
+    margin: 0;
+    padding: 0;
+    background-color: #ffe6f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+.signup-container {
+    background-color: #FF9EBE;
+    width: 30vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 1rem 1rem 2rem 1rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.signup-container .form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 0;
+}
+
+.signup-container .form-group input {
+    height: 2rem;
+    font-size: 1rem;
+    background-color: #ffe6f0;
+    color: #4b4444;
+    border: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+}
+
+.signup-container .form-group label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #ffe6f0;
+}
+
+.signup-container .middle{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    flex: 1 1;
+}
+
+.signup-container .middle .password-rules {
+    margin-bottom:0 ;
+    list-style: none;
+    text-align: left;
+    width: 100%;
+    padding: 0;
+}
+
+.signup-container .middle .password-rules li {
+    display: flex;
+    align-items: start;
+    text-align: start;
+    font-size: 0.9rem;
+    color: #ffe6f0;
+    margin-bottom: 0.2rem;
+}
+
+.signup-container .middle .password-rules i {
+    color: #ffe6f0;
+}
+
+.signup-container .middle .logo {
+    width: 6rem;
+    background: none;
+    height: auto;
+    margin-bottom: 0.5rem;
+    outline: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.signup-container .bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.signup-container .bottom .loginBtn {
+    width: 7rem;
+    height: 2.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: #ffe6f0;
+    color: #FF4C8B;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.signup-container .bottom .loginBtn:hover {
+    background-color: #FF4C8B;
+    color: #ffffff;
+}
+
+.signup-container .bottom .already-have-an-account {
+    color: #ffe6f0;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: underline;
+    align-self: flex-end;
+}

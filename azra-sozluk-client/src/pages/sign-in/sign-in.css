@@ -1,0 +1,110 @@
+.sign-in-page {
+    margin: 0;
+    padding: 0;
+    background-color: #ffe6f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+.sign-in-page .signin-container {
+    background-color: #FF9EBE;
+    width: 30vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 1rem 1rem 2rem 1rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.sign-in-page .signin-container .form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 0;
+}
+
+.sign-in-page .signin-container .form-group input {
+    height: 2rem;
+    font-size: 1rem;
+    background-color: #ffe6f0;
+    color: #4b4444;
+    border: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+}
+
+.sign-in-page .signin-container .form-group label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #ffe6f0;
+}
+
+
+
+.sign-in-page .signin-container  .logo {
+    width: 6rem;
+    background: none;
+    height: auto;
+    margin-bottom: 0.5rem;
+    outline: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.sign-in-page .signin-container .bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.sign-in-page .signin-container .bottom .forgot-password {
+    color: #ffe6f0;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.sign-in-page .signin-container .bottom .signin-button {
+    width: 7rem;
+    height: 2.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: #ffe6f0;
+    color: #FF4C8B;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    border: #ffe6f0;
+}
+
+.sign-in-page .signin-container .bottom .signin-button:hover {
+    background-color: #FF4C8B;
+    color: #ffffff;
+}
+
+.sign-in-page .signin-container .sign-up{
+    color: #ffe6f0;
+    font-size: 1rem;
+    align-self: center;
+}
+
+.sign-in-page .signin-container .sign-up span{
+    color: #ffe6f0;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: center;
+    text-decoration: underline;
+}

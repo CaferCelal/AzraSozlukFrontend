@@ -1,0 +1,220 @@
+.dashboard-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden; /* prevent body scroll */
+}
+
+.dashboard-container .blurred {
+    filter: blur(3px);
+    pointer-events: none;
+    user-select: none;
+}
+
+
+.dashboard-container .sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: 0.5rem;
+    background-color: #FF9EBE;
+    color: #ffe6f0;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    width: 15vw; /* fixed width */
+    min-width: 15vw; /* prevent shrinking */
+    max-width: 15vw;
+}
+
+.dashboard-container .sidebar-content {
+    flex-grow: 1;           /* take all remaining space */
+    overflow-y: auto;      /* scroll if needed */
+    padding-right: 0.3rem;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    overflow-x: hidden;
+}
+
+/* Chrome, Safari, and Edge */
+.dashboard-container .sidebar-content::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+/* Tag list styles */
+.dashboard-container .sidebar .tag-list {
+    list-style: none;
+    padding: 0.3rem;
+    margin: 0;
+}
+
+.dashboard-container .sidebar .tag-list .blog-count {
+    font-weight: normal;
+    font-size: 0.85rem;
+    color: #ffd6e8;
+    margin-left: 0.3rem;
+}
+
+.dashboard-container .tag-list li {
+    white-space: normal; /* allow wrapping */
+    word-wrap: break-word; /* break long words */
+    word-break: break-word; /* fallback */
+    line-height: 1.2rem; /* optional, for nicer spacing */
+    padding: 0.3rem 0.5rem;
+    margin: 4px 0;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+
+.dashboard-container .tag-list li.selected {
+    background-color: #ffe6f0;
+    color: #FF4C8B;
+    font-weight: bold;
+}
+
+.dashboard-container .tag-list li.selected .blog-count {
+    color: #FF4C8B; /* match text color of selected tag */
+    font-weight: bold; /* optional: match emphasis */
+}
+
+
+.dashboard-container .tag-list li:hover {
+    background-color: #ffffff;
+    color: #FF4C8B;
+}
+
+.dashboard-container .tag-list li:hover .blog-count{
+    background-color: #ffffff;
+    color: #FF4C8B;
+}
+
+/* Remove absolute positioning */
+.dashboard-container .add-tag-button {
+    background-color: #ffffff;
+    color: #ff4c8b;
+    border: none;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dashboard-container .add-tag-button:hover {
+    background-color: #ff4c8b;
+    color: #ffffff;
+}
+
+.dashboard-container .main-content {
+    background-color: #ffe6f0;
+    color: #ff4c8b;
+    width: 75vw;
+    height: 100vh;
+    overflow-y: auto;
+    padding: 1rem;
+    margin-top: 0;
+
+    scrollbar-width: none;  /* Firefox */
+    -ms-overflow-style: none;  /* IE 10+ */
+    position: relative;
+}
+
+.dashboard-container .main-content .top {
+    display: flex;
+    flex-direction: column; /* stack items vertically */
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+}
+
+.dashboard-container .main-content .top .bottom-row {
+    display: flex;
+    justify-content: space-between; /* space between button (left) and text (right) */
+    align-items: center;
+}
+
+.dashboard-container .main-content .top .add-blog-button {
+    background-color: #ff4c8b;
+    color: #ffffff;
+    border: none;
+    padding: 0.5rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dashboard-container .main-content .top .add-blog-button:hover {
+    background-color: #ffffff;
+    color: #ff4c8b;
+}
+
+.dashboard-container .main-content ul {
+    color: #ffe6f0;
+    list-style-type: none;
+    padding: 1rem;
+    margin-left: 0;
+}
+
+.dashboard-container .main-content ul li {
+    background-color: #ff4c8b; /* your pink color */
+    margin-bottom: 1rem;       /* space between items */
+    padding: 1rem;             /* space inside each item */
+    border-radius: 8px;        /* optional rounded corners */
+    color: #fff;               /* make text readable on pink */
+}
+
+.dashboard-container .main-content ul li.blog-item {
+    position: relative; /* make this the positioning context */
+}
+
+
+.dashboard-container .icon-container {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    display: flex;
+    gap: 8px; /* space between icons */
+    cursor: pointer; /* optional: make icons look clickable */
+}
+
+.dashboard-container .icon-container .count {
+    font-size: 0.85rem;
+    color: white;
+    align-self: center;
+}
+
+.main-content::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+.dashboard-container .main-content .signout-button {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1000;
+    cursor: pointer;
+    color: #ff4c8b;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.dashboard-container .dashboard-container .main-content .signout-button:hover {
+    transform: scale(1.1);
+}
+
+
+/* === ADVERTISEMENT === */
+.dashboard-container .advertisement {
+    width: 10vw;
+    height: 100vh;
+    background-color: #ffc0cb;
+    padding: 1rem;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+    color: #4b4444;
+}
+
+
